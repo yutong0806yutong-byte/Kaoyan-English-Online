@@ -1,0 +1,746 @@
+{
+ "id": "2027",
+ "year": 2027,
+ "title": "2027年全国硕士研究生招生考试 英语（一）",
+ "duration": 180,
+ "sections": [
+  {
+   "id": "cloze",
+   "type": "cloze",
+   "title": "Section I  Use of English",
+   "cn": "完形填空",
+   "score": 10,
+   "minutes": 20,
+   "directions": "Read the following text. Choose the best word (s) for each numbered blank and mark A, B, C or D on the ANSWER SHEET. (10 points)",
+   "groups": [
+    {
+     "id": "cloze",
+     "title": "Use of English",
+     "passage": [
+      "Soils are complex living entities. They form over thousands of years as inert rock is {{1}} by weathering, allowing microbes and fungi to create organic matter that becomes a rich {{2}} for all manner of life.",
+      "{{3}} soil, there would be few plants on the land and nothing for us or animals to eat. Even in today’s industrialised farming systems, 99 per cent of humanity’s food is {{4}} from plants growing in different kinds of soil. {{5}} we know staggeringly little about these life-giving ecosystems. ”Soils have long been the Cinderella of the sciences,” says Dr Bruce Lascelles, a soil consultant.",
+      "Soils are a {{6}} spot for environmental regulators, too. We have national conservation laws and international treaties {{7}} protecting forests, oceans and water and air quality. ”But not soils,” says Lascelles.",
+      "Down the ages, farmers have {{8}}, through trial and error, which soils will grow the biggest harvests, but there are still large {{9}} in their knowledge. The fertility of soils from one {{10}} to the next—even one square metre to the next—can differ hugely. But {{11}} these differences statistically to make the most of the land is often prohibitively expensive. {{12}} farmers knew more, they could fine-tune their methods, cutting the need for expensive fertiliser, {{13}}, and avoid over-intensive cultivation that destroys their most precious {{14}}.",
+      "It’s not just farmers who {{15}} an information drought. Soils are a major {{16}} in the global carbon budget. They {{17}} more than a third of the planet’s terrestrial carbon—three times more than the atmosphere. But we have very little data on how soil carbon {{18}} with the atmosphere, and whether soils are contributing to climate change by {{19}} it, or helping prevent climate change by capturing it. {{20}}, soils remain the hidden part of the climate cycle."
+     ],
+     "questions": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": {
+        "A": "piled up",
+        "B": "carried away",
+        "C": "broken down",
+        "D": "laid out"
+       },
+       "answer": "C",
+       "score": 0.5
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": {
+        "A": "experience",
+        "B": "habitat",
+        "C": "district",
+        "D": "heritage"
+       },
+       "answer": "B",
+       "score": 0.5
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": {
+        "A": "Without",
+        "B": "Despite",
+        "C": "Beyond",
+        "D": "Beneath"
+       },
+       "answer": "A",
+       "score": 0.5
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": {
+        "A": "borrowed",
+        "B": "recovered",
+        "C": "derived",
+        "D": "separated"
+       },
+       "answer": "C",
+       "score": 0.5
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": {
+        "A": "Or",
+        "B": "So",
+        "C": "Then",
+        "D": "Yet"
+       },
+       "answer": "D",
+       "score": 0.5
+      },
+      {
+       "n": 6,
+       "stem": "",
+       "options": {
+        "A": "proper",
+        "B": "sensitive",
+        "C": "blind",
+        "D": "favourite"
+       },
+       "answer": "C",
+       "score": 0.5
+      },
+      {
+       "n": 7,
+       "stem": "",
+       "options": {
+        "A": "aimed at",
+        "B": "based on",
+        "C": "coupled with",
+        "D": "named for"
+       },
+       "answer": "A",
+       "score": 0.5
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "options": {
+        "A": "guessed",
+        "B": "learned",
+        "C": "asked",
+        "D": "expected"
+       },
+       "answer": "B",
+       "score": 0.5
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "options": {
+        "A": "gaps",
+        "B": "depths",
+        "C": "spans",
+        "D": "leaks"
+       },
+       "answer": "A",
+       "score": 0.5
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "options": {
+        "A": "model",
+        "B": "sample",
+        "C": "stage",
+        "D": "field"
+       },
+       "answer": "D",
+       "score": 0.5
+      },
+      {
+       "n": 11,
+       "stem": "",
+       "options": {
+        "A": "exploring",
+        "B": "combining",
+        "C": "noticing",
+        "D": "maintaining"
+       },
+       "answer": "A",
+       "score": 0.5
+      },
+      {
+       "n": 12,
+       "stem": "",
+       "options": {
+        "A": "Until",
+        "B": "Though",
+        "C": "Because",
+        "D": "If"
+       },
+       "answer": "D",
+       "score": 0.5
+      },
+      {
+       "n": 13,
+       "stem": "",
+       "options": {
+        "A": "as usual",
+        "B": "by contrast",
+        "C": "for instance",
+        "D": "in fact"
+       },
+       "answer": "C",
+       "score": 0.5
+      },
+      {
+       "n": 14,
+       "stem": "",
+       "options": {
+        "A": "dream",
+        "B": "memory",
+        "C": "expertise",
+        "D": "resource"
+       },
+       "answer": "D",
+       "score": 0.5
+      },
+      {
+       "n": 15,
+       "stem": "",
+       "options": {
+        "A": "prove",
+        "B": "face",
+        "C": "survive",
+        "D": "affect"
+       },
+       "answer": "B",
+       "score": 0.5
+      },
+      {
+       "n": 16,
+       "stem": "",
+       "options": {
+        "A": "example",
+        "B": "factor",
+        "C": "pattern",
+        "D": "symbol"
+       },
+       "answer": "B",
+       "score": 0.5
+      },
+      {
+       "n": 17,
+       "stem": "",
+       "options": {
+        "A": "renew",
+        "B": "spare",
+        "C": "contain",
+        "D": "blend"
+       },
+       "answer": "C",
+       "score": 0.5
+      },
+      {
+       "n": 18,
+       "stem": "",
+       "options": {
+        "A": "compares",
+        "B": "competes",
+        "C": "identifies",
+        "D": "interacts"
+       },
+       "answer": "D",
+       "score": 0.5
+      },
+      {
+       "n": 19,
+       "stem": "",
+       "options": {
+        "A": "replacing",
+        "B": "releasing",
+        "C": "locating",
+        "D": "labelling"
+       },
+       "answer": "B",
+       "score": 0.5
+      },
+      {
+       "n": 20,
+       "stem": "",
+       "options": {
+        "A": "Indeed",
+        "B": "However",
+        "C": "Moreover",
+        "D": "Rather"
+       },
+       "answer": "A",
+       "score": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "readingA",
+   "type": "reading",
+   "title": "Section II  Reading Comprehension · Part A",
+   "cn": "阅读理解 A 节",
+   "score": 40,
+   "minutes": 70,
+   "directions": "Read the following four texts. Answer the questions below each text by choosing A, B, C or D. Mark your answers on the ANSWER SHEET. (40 points)",
+   "groups": [
+    {
+     "id": "text1",
+     "title": "Text 1",
+     "passage": [
+      "In 2022, a survey of Gen Z consumers uncovered a remarkable surge of interest in sustainability, especially in fashion. The focus of the then-10- to 25-year-old crowd of about 70 million souls was on wasteful manufacturing and landfills of perfectly good, unsold clothing. Three out of four Gen Zers said sustainable practices were more important than brand name when making purchase decisions. Since then, sustainability has become a universal value.",
+      "Today, the Gen Z-inspired thrifting movement has grown into a significant clothing industry market segment. Goodwill Industries, the 123-year-old, social-service nonprofit association of more than 3,000 thrift stores, recently reported 2025 sales of about $7 billion. All told, the thrifting industry is generating more than $50 billion a year in the U.S. and expected to grow by double-digit percentages for the next several years. That represents about 15% of the total U.S. retail clothing market.",
+      "The impact of the thrifting and resale movement on the clothing industry is hard to measure but theoretically could be substantial. For example, the online price list of a Goodwill outlet in the Chicago area lists secondhand blazers for about $6. At merchants like TJ Maxx, a women’s basic blazer starts at about $40. Every secondhand blazer Goodwill sells could cost the clothing industry many times that in revenue.",
+      "The thrifting trend reflects anti-consumer sentiment that is starting to show up more frequently in the headlines. A recent opinion piece in The Wall Street Journal by a university junior seems to capture the zeitgeist: ”Why Gen Z Is Rejecting Influencer Culture.”",
+      "”Influencers were supposed to make my generation more materialistic ... to want the clothes, apartments and vacations we saw on social media,” writes Caroline Giuffra. ”Instead, for many of us, constant exposure to staged and exaggerated wealth hasn’t intensified material desire; it’s drained it.” Giuffra notes there is an ”underconsumption” trend on Tik- Tok that includes videos of people talking about adopting modest lifestyles. ”Perhaps this is what postmaterialism looks like in the digital age. Not a rejection of beauty, but a rejection of spectacle.”",
+      "In an economy that recent economic news suggests is stalling, how can retailers and brands entice and retain loyal customers? Human-ness is the secret ingredient, says brand consultant Lou Dubois. In a piece he wrote last year, he advised, ”Brands need to act, operate, and sound more human. Particularly in the age of AI, ensuring that your brand stands out with a consistent, non-automated voice is perhaps more critical than ever.”"
+     ],
+     "questions": [
+      {
+       "n": 21,
+       "stem": "The survey in 2022 revealed that the majority of Gen Zers",
+       "options": {
+        "A": "disapproved of wasteful practices.",
+        "B": "attached importance to brand names.",
+        "C": "went after the latest fashion products.",
+        "D": "were hesitant about purchase decisions."
+       },
+       "answer": "A",
+       "score": 2
+      },
+      {
+       "n": 22,
+       "stem": "It can be inferred from Paragraph 2 that Goodwill Industries",
+       "options": {
+        "A": "has prospered as a result of special promotions.",
+        "B": "has benefited from the boom in thrift shopping.",
+        "C": "is expected to pioneer the retail clothing market.",
+        "D": "is adjusting business to young consumers’ tastes."
+       },
+       "answer": "B",
+       "score": 2
+      },
+      {
+       "n": 23,
+       "stem": "It is indicated that the Gen Z-inspired movement could",
+       "options": {
+        "A": "lead to protests against anti-consumerism.",
+        "B": "bring about reforms in secondhand outlets.",
+        "C": "serve as an inspiration for online merchants.",
+        "D": "drive down revenue in the clothing industry."
+       },
+       "answer": "D",
+       "score": 2
+      },
+      {
+       "n": 24,
+       "stem": "In Giuffra’s opinion, many Gen Zers",
+       "options": {
+        "A": "are immune to influencer content.",
+        "B": "are doubtful about modest lifestyles.",
+        "C": "get lost easily in a materialistic world.",
+        "D": "advocate moderate use of social media."
+       },
+       "answer": "A",
+       "score": 2
+      },
+      {
+       "n": 25,
+       "stem": "Dubois would agree that retailers and brands need to",
+       "options": {
+        "A": "retain customers with the aid of AI.",
+        "B": "optimize operation with automation.",
+        "C": "give priority to customer experience.",
+        "D": "improve human resources management."
+       },
+       "answer": "C",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "id": "text2",
+     "title": "Text 2",
+     "passage": [
+      "Public libraries offer readers the chance to enter into worlds of horror through classics such as Mary Shelley’s ”Frankenstein” or Bram Stoker’s ”Dracula.” But Illinois librarians say a real horror story haunts them: e-book and audiobook licensing.",
+      "Libraries in Illinois pay more and receive less, said Monica Harris, executive director of the Reaching Across Illinois Library System. Some are being charged up to seven times more than the general public for identical e-books and audiobooks.",
+      "Unlike physical books, e-books and audiobooks are not owned by libraries but instead are temporarily licensed to them. After a set time or number of checkouts, libraries must repurchase the item or lose access to it —a repetitive and costly cycle that eats away at budgets.",
+      "”More and more taxpayer-funded library budgets are being eaten up by this licensing at unreasonably high prices,” Harris said. ”That growing cost is why librarians are pushing lawmakers to pass legislation that would prohibit publishers from offering electronic licensing agreements that restrict what they call ”customary” library functions.",
+      "The bill, which passed the Illinois House without opposition last week, would prevent publishers from charging libraries more than the public for the same item or imposing checkout limits on temporary licenses. Publishers would also be prohibited from limiting the number of e-book or audiobook licenses a library could purchase.",
+      "Author and publisher associations say the bill puts the economic livelihood of the people whose books fill library shelves in jeopardy. “When publishers cannot comply with the bill’s extreme and restrictive mandates, libraries risk losing access to digital books entirely,” Association of American Publishers CEO Maria Pallante and The Authors Guild CEO Mary Rasenberger said in a joint statement. “Authors, independent bookstores, and artists across music, film, and literature all depend on the licensing framework this legislation attempts to dismantle to protect them from piracy and safeguard the modest promise of remuneration for their work.”",
+      "Kate Hall, executive director of the Northbrook Public Library, said the current system limits the number of books people can find while forcing libraries to repeatedly repurchase the same titles. With more money to work with, Hall and other librarians said they would look to expand their libraries’ digital book collection. ”The pot of money that we’re using for us would remain the same, but what we’re able to provide for our community will expand exponentially,” Hall said.",
+      "Greater resources would bring even more people into reading who otherwise couldn’t afford it, said Cynthia Robinson, executive director of the Illinois Library Association. ”Libraries can support everybody. All you need is your library card and that doesn’t cost anything.”"
+     ],
+     "questions": [
+      {
+       "n": 26,
+       "stem": "”Frankenstein” and ”Dracula” are mentioned to",
+       "options": {
+        "A": "emphasize the declining interest in public libraries.",
+        "B": "highlight the enduring popularity of horror stories.",
+        "C": "show Illinois librarians’ efforts to promote classics.",
+        "D": "introduce a problem faced by libraries in Illinois."
+       },
+       "answer": "D",
+       "score": 2
+      },
+      {
+       "n": 27,
+       "stem": "What can be learned about e-books and audio books from Paragraphs 2 and 3?",
+       "options": {
+        "A": "They mean extra expenses for library users.",
+        "B": "They are a huge financial burden on libraries.",
+        "C": "Their high prices are offset by their advantages.",
+        "D": "Their checkouts outnumber those of physical books."
+       },
+       "answer": "B",
+       "score": 2
+      },
+      {
+       "n": 28,
+       "stem": "The bill would allow libraries in Illinois to",
+       "options": {
+        "A": "secure favorable licensing agreements.",
+        "B": "provide innovative services to readers.",
+        "C": "increase their annual operating budgets.",
+        "D": "enhance their partnerships with book stores."
+       },
+       "answer": "A",
+       "score": 2
+      },
+      {
+       "n": 29,
+       "stem": "Author and publisher associations hold that the bill may",
+       "options": {
+        "A": "result in tough anti-piracy measures.",
+        "B": "harm the interests of involved parties.",
+        "C": "speed up the circulation of digital books.",
+        "D": "overlook the concerns of general readers."
+       },
+       "answer": "B",
+       "score": 2
+      },
+      {
+       "n": 30,
+       "stem": "Which of the following would both Hall and Robinson support?",
+       "options": {
+        "A": "Upgrading library facilities.",
+        "B": "Expanding library collections.",
+        "C": "Extending library opening hours.",
+        "D": "Diversifying library funding sources."
+       },
+       "answer": "B",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "id": "text3",
+     "title": "Text 3",
+     "passage": [
+      "In the spring of 2019, a nature photographer hiking in the mountains of northern China snapped an image of an unusual insect: a fly that appeared to be disguised as a bumblebee. The photographer uploaded the image to iNaturalist, a citizen science platform, where it attracted the attention of an entomologist. The following year, the entomologist published a paper describing the bumblebee mimic as a new species, now known as the mountain ghost stiletto fly.",
+      "It’s a testament to the power of citizen science - and it’s not an isolated occurrence, according to a new study, which documents how scientists are harnessing iNaturalist data. Since iNaturalist was founded in 2008, observations submitted to the platform have been incorporated into more than 5,000 peer-reviewed papers, with references exploding in recent years. More than 1,400 such articles were published in 2022 alone - 10 times as many as just five years earlier.",
+      "The data has helped scientists identify new species, explore animal behavior and track the spread of invasive organisms, among other things. “iNaturalist is really pervasive throughout the biodiversity research,” said Corey Callaghan, an ecologist at the University of Florida and an author of the paper, which was published in *BioScience* on Monday. “It is fundamentally shaping the way that scientists think about research and think about designing studies and think about asking questions about biodiversity.”",
+      "Although May 2024, the researchers had identified 5,250 papers that used iNaturalist data. In many published papers, scientists drawing upon iNaturalist observations have analyzed basic data on the presence and absence of particular species. But even this seemingly simple data can shed light on many different processes and phenomena. In a 2023 paper, for instance, researchers used iNaturalist data to determine that the geographic range of the jaguarundi, a Latin American wild cat, no longer matched the map drawn up by experts. The cats seemed to have retreated from some former territory in Argentina, Uruguay and Paraguay.",
+      "Over the last few years, an increasing share of papers have gone beyond basic presence and absence data to analyze the content of user-submitted photos. “The iNaturalist imagery is a really rich data source,” said Brittany Mason, a data management analyst at the University of Florida and an author of the study. “And it seems like researchers are starting to pick up on this.”",
+      "Still, the authors stress, data from iNaturalist, which has a variety of limitations, will never be a substitute for expert observations and professionally trained field biologists. Data from the platform can complement and accelerate the research that trained scientists are doing, they said."
+     ],
+     "questions": [
+      {
+       "n": 31,
+       "stem": "What can be learned from Paragraph 1?",
+       "options": {
+        "A": "Northern China is known for rich biodiversity.",
+        "B": "Snapshots are indispensable to insect studies.",
+        "C": "A low-profile platform has received great acclaim.",
+        "D": "A photo has led to the discovery of a new species."
+       },
+       "answer": "D",
+       "score": 2
+      },
+      {
+       "n": 32,
+       "stem": "According to Paragraphs 2 and 3, iNaturalist",
+       "options": {
+        "A": "keeps a record of breakthroughs in science.",
+        "B": "does well in analyzing amateur observations.",
+        "C": "plays an important part in biodiversity research.",
+        "D": "strives to foster the scientific literacy of citizens."
+       },
+       "answer": "C",
+       "score": 2
+      },
+      {
+       "n": 33,
+       "stem": "The 2023 paper is mentioned to illustrate that",
+       "options": {
+        "A": "jaguarundis have returned to their territories.",
+        "B": "biologists are observing nature in new ways.",
+        "C": "citizen scientists tend to question conventions.",
+        "D": "basic data can help form new understandings."
+       },
+       "answer": "D",
+       "score": 2
+      },
+      {
+       "n": 34,
+       "stem": "Mason’s words point to the fact that",
+       "options": {
+        "A": "large image collections are in short supply.",
+        "B": "researchers are making better use of iNaturalist.",
+        "C": "scientists are feeling a strong urge to cooperate.",
+        "D": "user-submitted photos are under stricter scrutiny."
+       },
+       "answer": "B",
+       "score": 2
+      },
+      {
+       "n": 35,
+       "stem": "In the last paragraph, the authors stress",
+       "options": {
+        "A": "the urgency to train scientists.",
+        "B": "the need to promote iNaturalist.",
+        "C": "the necessity of expert fieldwork.",
+        "D": "the richness of iNaturalist’s images."
+       },
+       "answer": "C",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "id": "text4",
+     "title": "Text 4",
+     "passage": [
+      "A new study appearing in the peer-reviewed science journal PLOS Water on June 24 suggests that cloud seeding could eventually allow humans to disrupt or steer natural disasters, like hurricanes.",
+      "“The growing impact of weather extremes on society highlights that traditional approaches such as dams, levees, and insurance alone may not be sufficient to address the widespread consequences of these hazards,” the authors say. Their proposed solution: Use existing technology (often used to extract rain from clouds), and supercharge it with high-tech data and analysis. Done correctly, humans might be able to disrupt huge weather systems and protect densely populated areas.",
+      "In the study, scientists suggested that small, carefully-timed cloud seeding operations applied days before the peak of an extreme weather event could have shifted the track of Superstorm Sandy in 2012 by about 300 miles to miss New York City and reduced the amount of precipitation carried by a 2022 atmospheric river that caused flooding in California by about 5%.",
+      "Critics say it’s a far-fetched idea with little proof. Katja Friedrich, an assistant professor at the University of Colorado, said that “there is currently no scientific evidence” supporting the idea that existing cloud-seeding technologies “can modify large-scale weather systems, in particular severe weather systems like hurricanes and thunderstorms, that are driven by large dynamic forcing.”",
+      "Previous research on the topic has proven tricky. Researchers tried something similar decades ago with cloud seeding to weaken hurricanes and found it hard to measure the effect of their experiments. They found it “is very difficult to separate the effects of human intervention from the natural variability of hurricanes,” said Kara Lamb, an associate research scientist at Columbia University.",
+      "In a best-case scenario, the notion of steering a natural disaster is an ethical dilemma. Saving New York City from a direct hit could, theoretically, put people in New England in harm’s way. Is that ethical?",
+      "Authors say that’s a question for others in the future. “We are focused for now on developing the science and engineering capacity, and are cognizant of the ethical and control issues, but not focused on them at this point,” said study coauthor Upmanu Lall of Arizona State University.",
+      "Critics say that hurdle is gigantic. Storms involve complex flows originating over a wide region and evolving in complicated ways. “And even if humans could move storms, the political, international and legal fallout would be so great that it would never happen,” said Robert Rauber, a director emeritus at the University of Illinois."
+     ],
+     "questions": [
+      {
+       "n": 36,
+       "stem": "The new study proposed a solution featuring ()",
+       "options": {
+        "A": "a refined use of existing technology",
+        "B": "better assessment of disaster damage",
+        "C": "forecasting weather extremes",
+        "D": "radical revision of traditional approaches"
+       },
+       "answer": "A",
+       "score": 2
+      },
+      {
+       "n": 37,
+       "stem": "It can be learned from paragraph 3 that the study demonstrated ()",
+       "options": {
+        "A": "the growing challenges of climate change",
+        "B": "the difficulties of large-scale weather control",
+        "C": "the potential effects of the new strategy",
+        "D": "the internal mechanisms of cloud seeding"
+       },
+       "answer": "C",
+       "score": 2
+      },
+      {
+       "n": 38,
+       "stem": "Friedrich holds that the idea suggested by the study ()",
+       "options": {
+        "A": "needs to be modified",
+        "B": "proves to be ill-deferred",
+        "C": "lacks evidential support",
+        "D": "demands scholarly attention"
+       },
+       "answer": "C",
+       "score": 2
+      },
+      {
+       "n": 39,
+       "stem": "According to paragraph 5, previous research failed to ()",
+       "options": {
+        "A": "take natural variability into consideration",
+        "B": "predict accurately the tracks of hurricanes",
+        "C": "assess the use of cloud-seeding technologies",
+        "D": "determine the impact of human intervention"
+       },
+       "answer": "D",
+       "score": 2
+      },
+      {
+       "n": 40,
+       "stem": "With regard to the study’s proposal, critics are concerned with ()",
+       "options": {
+        "A": "the barriers to its implementation",
+        "B": "the disagreement over its reliability",
+        "C": "the way out of its political dilemma",
+        "D": "the consequences of its legal loopholes"
+       },
+       "answer": "A",
+       "score": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "readingB",
+   "type": "partB",
+   "title": "Section II  Reading Comprehension · Part B",
+   "cn": "阅读理解 B 节（新题型）",
+   "score": 10,
+   "minutes": 20,
+   "directions": "In the following text, some sentences have been removed. For Questions 41 - 45, choose the most suitable one from the list A - G to fit into each of the numbered blanks. There are two extra choices, which do not fit in any of the blanks. Mark your answers on the ANSWER SHEET. (10 points)",
+   "subtype": "gap_fill",
+   "groups": [
+    {
+     "id": "partB",
+     "title": "Part B",
+     "options": {
+      "A": "Finally, ask the chatbot: “Given this context about my health, please give me three questions I should ask my doctor during my upcoming visit.”",
+      "B": "A.I. can be a useful tool in medicine, but before we give it the job of solving the most vexing medical conditions, let’s put it to work for doctors as their helpmate tool.",
+      "C": "That includes me —I now routinely use A.I. to search medical literature, I use A.I. scribes to take medical notes, and I use privacy-compliant models when I need a second opinion.",
+      "D": "An A.I. second opinion should be a conversation starter with your doctor. It can help to inform a diagnosis, but it shouldn’t be relied on for advice on treatment plans, an area in which models frequently fall short.",
+      "E": "I have no doubt that models will continue to improve at understanding health information, but I continue to encourage all my patients to seriously consider privacy implications before turning over large amounts of health data.",
+      "F": "Because large language models are so aligned to your unconscious desires, they can pick up on what information resonates with you most powerfully and expose you to more of it, mistakenly assuming that it’s what you want.",
+      "G": "A.I. tools are capable of giving expert-level medical advice, but their performance is almost entirely dependent on having the full picture of your health, like any health conditions, your medications and what your daily life is like."
+     },
+     "questions": [
+      {
+       "n": 41,
+       "answer": "A",
+       "score": 2
+      },
+      {
+       "n": 42,
+       "answer": "G",
+       "score": 2
+      },
+      {
+       "n": 43,
+       "answer": "F",
+       "score": 2
+      },
+      {
+       "n": 44,
+       "answer": "D",
+       "score": 2
+      },
+      {
+       "n": 45,
+       "answer": "C",
+       "score": 2
+      }
+     ],
+     "passage": [
+      "As a practicing physician and an A.I. researcher, I believe that when used appropriately, large language models are the greatest tool for empowering patients since the invention of the internet. But they also carry new risks, like degrading the doctor-patient relationship, or pulling people into spirals of anxiety as they pepper a chatbot with questions. As we take part in this exhilarating new phase of health care, here is what I want my patients to know about using A.I. for their health.",
+      "Use A.I. to enhance, but not replace, your medical appointments.",
+      "One of the best ways I see my patients use A.I. is to better prepare for doctors’ visits. Let’s say you are going to the doctor because of a bothersome cough. Here’s a tip: Pull up your medical notes and remove all identifiable information. Copy those notes into an A.I. tool and give the model a current update of your health concerns. Then ask the chatbot to concisely summarize all this information. {{41}}",
+      "Figure out what’s important",
+      "{{42}} Doctors learn in medical school what symptoms and descriptions from patients to home in on. To figure out the most effective way to describe your symptoms, you can ask a chatbot to “interview me as if you’re a doctor”; the question-and-answer process can lead to clearer explanations and also help to exclude other conditions that might cause unnecessary alarm.",
+      "Beware of sycophancy",
+      "The tendency of language models to try to please their users is especially troublesome for people using A.I. to answer health questions. {{43}} To avoid this, patients should explicitly tell the models why they are asking questions. If a conversation is increasing your anxiety, sycophancy is probably at play and it’s time to talk to your physician directly.",
+      "Second opinions are powerful, but use caution",
+      "Diagnostic errors cause almost 800,000 deaths or permanent disabilities in the United States each year. Decades of policy reforms have barely moved this number. A.I.’s ability to help identify errors early could make it one of our best tools for saving patients’ lives. Still, I advise my patients to be cautious about seeking second opinions from chatbots. {{44}}",
+      "Be honest about A.I. use (for patients and doctors)",
+      "One of the great ironies of medical care in 2026 is that both patients and doctors routinely talk to A.I. systems without disclosing it to each other. A survey published last year found that nearly 66 percent of physicians reported having used A.I. in their practice in 2024. {{45}}",
+      "Being honest about our A.I. use, in my experience, strengthens trust between doctors and patients and will hopefully lead to better care."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "translation",
+   "type": "translation",
+   "title": "Section II  Reading Comprehension · Part C",
+   "cn": "英译汉",
+   "score": 10,
+   "minutes": 25,
+   "directions": "Read the following text carefully and then translate the underlined segments into Chinese. Write your answers on the ANSWER SHEET. (10 points)",
+   "groups": [
+    {
+     "id": "partC",
+     "title": "Part C",
+     "passage": [
+      "In an influential 2016 editorial in the journal Nature, Daniel Sarewitz warned that scientific research is being undermined by a glut of overpublishing. <u>Current trends ”threaten science with drowning in the noise of its own rising productivity,” he wrote, adding that avoiding such an outcome ”will, in part, require much more selective publication.”</u> This sentiment has since been repeated so often that it has practically become an accepted truism.",
+      "If we were forced to choose between quantity and quality in the production of research, quality seems the obvious choice. We reject the notion that improving the quality of scientific publishing requires limiting the quantity, however. <u>On the contrary, we believe that rules and procedures designed to suppress quantity could end up harming the research community and hindering the emergence of new, creative ideas.</u>",
+      "Quantity does not need to come at the cost of quality, and there are significant upsides to quantity in publishing. More scientific papers and more scientific communication can contribute to the quality of the research enterprise as a whole, for a number of important reasons.",
+      "One advantage of quantity is that greater numbers of studies and publications allow greater opportunities to observe both successful and failed replications. <u>A greater volume of such successful and failed attempts not only weeds out individual flawed studies, it also highlights the insights from different areas of inquiry that time and again have resisted refutation.</u>",
+      "Multidisciplinary research has long been observed to increase insights from different fields of science. <u>Increasing quantity can assist in this regard, because it can bring together individual scientists and their institutions, with benefits for science as a whole.</u> More publishing, particularly of cross-disciplinary collaborations, increases the chance of exposure and creates more opportunities to draw on the knowledge of new collaborators.",
+      "Public understanding of science is a critical factor in determining what research has a practical impact. <u>At times it is necessary to bring an idea to many different audiences, both to convey its importance and to open minds to evidence supporting novel or controversial findings.</u> Quantity creates openings for science to be applied more effectively, especially when an important idea is either not easily grasped or not easily accepted by others for social or emotional reasons."
+     ],
+     "questions": [
+      {
+       "n": 46,
+       "text": "Current trends ”threaten science with drowning in the noise of its own rising productivity,” he wrote, adding that avoiding such an outcome ”will, in part, require much more selective publication.”",
+       "score": 2
+      },
+      {
+       "n": 47,
+       "text": "On the contrary, we believe that rules and procedures designed to suppress quantity could end up harming the research community and hindering the emergence of new, creative ideas.",
+       "score": 2
+      },
+      {
+       "n": 48,
+       "text": "A greater volume of such successful and failed attempts not only weeds out individual flawed studies, it also highlights the insights from different areas of inquiry that time and again have resisted refutation.",
+       "score": 2
+      },
+      {
+       "n": 49,
+       "text": "Increasing quantity can assist in this regard, because it can bring together individual scientists and their institutions, with benefits for science as a whole.",
+       "score": 2
+      },
+      {
+       "n": 50,
+       "text": "At times it is necessary to bring an idea to many different audiences, both to convey its importance and to open minds to evidence supporting novel or controversial findings.",
+       "score": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writingA",
+   "type": "writing",
+   "title": "Section III  Writing · Part A",
+   "cn": "小作文（应用文）",
+   "score": 10,
+   "minutes": 15,
+   "directions": "",
+   "groups": [
+    {
+     "id": "writingA",
+     "title": "Writing",
+     "questions": [
+      {
+       "n": 51,
+       "prompt": "Read the following email from your friend Paul and write him a reply.\n> Dear Li Ming,\n> In your last email you suggested I pay a visit to some factories in your hometown and learn about their latest developments. I’d love to do that in the coming weeks. Can you recommend one or two to me? And is it ok if I take my six-year-old daughter with me? Thanks.\n> Paul\nWrite your answer in about 100 words on the Answer sheet. Do not use your own name in your email; use “Li Ming” instead. (10 points)",
+       "score": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writingB",
+   "type": "writing",
+   "title": "Section III  Writing · Part B",
+   "cn": "大作文（图画/图表作文）",
+   "score": 20,
+   "minutes": 30,
+   "directions": "",
+   "groups": [
+    {
+     "id": "writingB",
+     "title": "Writing",
+     "questions": [
+      {
+       "n": 52,
+       "prompt": "Write an essay based on the charts below. In your essay, you should\n1) describe the charts briefly,\n2) interpret the charts, and\n3) give your comments.\nWrite your answer in 160-200 words on the ANSWER SHEET. (20 points)",
+       "score": 20,
+       "images": [
+        "data/img/2027-q52.png"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
